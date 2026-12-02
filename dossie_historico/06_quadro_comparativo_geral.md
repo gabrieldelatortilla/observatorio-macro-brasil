@@ -1,6 +1,6 @@
 # 🏛️ Observatório Macro Brasil: Quadro Comparativo de Governos (2003 - 2026)
 
-> **Data de Geração:** 01/11/2026 12:17 | **Fonte Primária:** Banco Central do Brasil (SGS) e IBGE
+> **Data de Geração:** 02/12/2026 00:41 | **Fonte Primária:** Banco Central do Brasil (SGS) e IBGE
 
 Este documento apresenta uma consolidação puramente estatística e factual comparando os mandatos de **Lula (1 e 2)**, **Dilma Rousseff**, **Michel Temer**, **Jair Bolsonaro** e **Lula (3)** sob a ótica das principais variáveis macroeconômicas.
 
@@ -9,13 +9,13 @@ Este documento apresenta uma consolidação puramente estatística e factual com
 | Indicador Econômico | Lula 1 e 2 (2003-10) | Dilma 1 e 2 (2011-16) | Temer (2016-18) | Bolsonaro (2019-22) | Lula 3 (2023-Presente) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Duração do Mandato** | 8 anos (96 meses) | 5,6 anos (68 meses) | 2,3 anos (28 meses) | 4 anos (48 meses) | ~4 anos (45 meses) |
-| **Inflação Acumulada (IPCA)** | **+56.68%** | **+48.21%** | **+7.68%** | **+26.93%** | **+18.87%** |
-| **Média Mensal IPCA** | 0.47% | 0.58% | 0.27% | 0.5% | 0.39% |
+| **Inflação Acumulada (IPCA)** | **+56.68%** | **+48.21%** | **+7.68%** | **+26.93%** | **+19.04%** |
+| **Média Mensal IPCA** | 0.47% | 0.58% | 0.27% | 0.5% | 0.38% |
 | **Salário Mínimo (Nominal)** | R$ 200 → R$ 510 | R$ 540 → R$ 880 | R$ 880 → R$ 954 | R$ 998 → R$ 1212 | R$ 1302 → R$ 1621 |
-| **Ganho Real do Salário Mínimo** | **+62.75%** | **+9.95%** | **+0.68%** | **-4.33%** | **+4.74%** |
-| **Dólar Comercial (Início → Fim)** | R$ 3.44 → R$ 1.69 (-50,7%) | R$ 1.67 → R$ 3.21 (+91,6%) | R$ 3.26 → R$ 3.89 (+19,3%) | R$ 3.74 → R$ 5.24 (+40,1%) | R$ 5.20 → R$ 5.14 (-1,1%) |
-| **Taxa Selic Média (% a.a.)** | 14.78% | 10.95% | 9.09% | 6.39% | 13.12% |
-| **Dívida Bruta (% PIB)** | 55.48% → 51.77% | 52.4% → 69.34% | 69.98% → 75.27% | 75.44% → 71.68% | 71.38% → 82.93% |
+| **Ganho Real do Salário Mínimo** | **+62.75%** | **+9.95%** | **+0.68%** | **-4.33%** | **+4.59%** |
+| **Dólar Comercial (Início → Fim)** | R$ 3.44 → R$ 1.69 (-50,7%) | R$ 1.67 → R$ 3.21 (+91,6%) | R$ 3.26 → R$ 3.89 (+19,3%) | R$ 3.74 → R$ 5.24 (+40,1%) | R$ 5.20 → R$ 5.13 (-1,1%) |
+| **Taxa Selic Média (% a.a.)** | 14.78% | 10.95% | 9.09% | 6.39% | 13.15% |
+| **Dívida Bruta (% PIB)** | 55.48% → 51.77% | 52.4% → 69.34% | 69.98% → 75.27% | 75.44% → 71.68% | 71.38% → 83.7% |
 
 ---
 

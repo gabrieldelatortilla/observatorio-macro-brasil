@@ -1,6 +1,6 @@
 # 🏛️ Observatório Brasil: Atos do Executivo, Decisões e Auditoria de Políticas Públicas
 
-> **Última Atualização:** 07/11/2026 12:30 | **Fonte:** Câmara dos Deputados (Dados Abertos) e DOU
+> **Última Atualização:** 02/12/2026 00:41 | **Fonte:** Câmara dos Deputados (Dados Abertos) e DOU
 
 Este módulo audita as decisões normativas, decretos, medidas provisórias e as principais controvérsias regulatórias do mandato presidencial em curso.
 
@@ -25,13 +25,13 @@ Este módulo audita as decisões normativas, decretos, medidas provisórias e as
 
 | Número/Ano | Apresentação | Ementa Resumida |
 | :---: | :---: | :--- |
+| **MPV 1403/2026** | 2026-11-30 | Abre crédito extraordinário em favor do Ministério de Minas e Energia, no valor de R$ 11.012.000.000,00, para os fins que especifica |
+| **MPV 1402/2026** | 2026-11-30 | Abre crédito extraordinário, em favor dos Ministérios do Meio Ambiente e Mudança do Clima, do Desenvolvimento e Assistência Social, Família e Combate à Fome e dos Povos Indígenas, no valor de R$ 24.628.340,00, para os fins que especifica. |
+| **MPV 1401/2026** | 2026-11-30 | Altera a Lei nº 8.745, de 9 de dezembro de 1993, para permitir a prorrogação de contratos por tempo determinado destinados ao combate a emergências ambientais. |
+| **MPV 1400/2026** | 2026-11-09 | Altera a Lei nº 14.237, de 19 de novembro de 2021, para prorrogar o prazo de vigência do Auxílio Gás do Povo. |
 | **MPV 1399/2026** | 2026-11-04 | Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual |
 | **MPV 1398/2026** | 2026-10-21 | Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00, para o fim que especifica. |
 | **MPV 1397/2026** | 2026-10-21 | Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$6.494.296.446,00, para o fim que especifica. |
 | **MPV 1396/2026** | 2026-10-13 | Dispõe sobre a autenticação, a identificação e o bloqueio de chamadas telefônicas e mensagens nas redes de telecomunicações e institui base de dados centralizada de recursos de numeração. |
 | **MPV 1395/2026** | 2026-10-09 | Abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 7.520.000.000,00, para o fim que especifica. |
 | **MPV 1394/2026** | 2026-09-25 | Proíbe a exploração, a oferta, a intermediação e a publicidade de loterias de apostas de quota fixa no território nacional, institui o Comitê Interinstitucional de Fiscalização da Exploração e da Publicidade Ilegal de Apostas de Quota Fixa, e altera a Lei nº 14.790, de 29 de dezembro de 2023. |
-| **MPV 1393/2026** | 2026-09-25 | Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências. |
-| **MPV 1392/2026** | 2026-09-22 | Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento e Assistência Social, Família e Combate à Fome e dos Povos Indígenas, no valor de R$ 64.289.400,00, para os fins que especifica. |
-| **MPV 1391/2026** | 2026-09-11 | Autoriza a concessão de subvenção econômica aos produtores e importadores de óleo diesel e suas correntes, com a finalidade de garantir o fornecimento de óleo diesel e suas correntes em todo o território nacional, enquanto houver instabilidade na oferta de combustíveis decorrentes de conflitos geopolíticos, e dispõe sobre o tratamento tributário dos depósitos a prazo sem emissão de certificado para fins do imposto de que trata a Lei nº 8.894, de 21 de junho de 1994. |
-| **MPV 1390/2026** | 2026-09-09 | Abre crédito extraordinário, em favor de Operações Oficiais de Crédito, no valor de R$ 375.000.000,00, para o fim que especifica. |
